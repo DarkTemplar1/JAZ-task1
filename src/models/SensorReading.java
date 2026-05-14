@@ -1,5 +1,7 @@
 package src.models;
 
+import java.util.Locale;
+
 public class SensorReading {
 
     private final String nazwa;
@@ -22,7 +24,7 @@ public class SensorReading {
     }
 
     public String toString() {
-        return String.format(java.util.Locale.US, "%s: %.3f", nazwa, wartosc);
+        return String.format(Locale.US, "%s: %.3f", nazwa, wartosc);
     }
 
     public boolean equals(Object o) {
